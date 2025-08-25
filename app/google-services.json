@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "243128012359",
+    "firebase_url": "https://kindly-beauty-center-default-rtdb.firebaseio.com",
+    "project_id": "kindly-beauty-center",
+    "storage_bucket": "kindly-beauty-center.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:243128012359:android:b3449d3ddf4f9ddf0e2b62",
+        "android_client_info": {
+          "package_name": "kindlybeauty.ezs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMBXFp6_iR08YjWrPHgqp6J2cFOPbEF-0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
